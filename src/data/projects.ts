@@ -46,10 +46,11 @@ export const projects: Project[] = [
     title: "incident-triage-agent",
     category: "ai",
     description: text(
-      "Python agent MVP with an isolated workspace, pytest patch validation, SHA-256 audit logs and a benchmark against a single-call baseline.",
-      "MVP de agente Python con workspace aislado, validación de parches con pytest, logs SHA-256 y benchmark contra un baseline de una sola llamada.",
+      "Python agent MVP with restricted file edits, pytest verification and SHA-256 audit records. 28 tests pass in CI on Python 3.11–3.13. A deterministic offline oracle validates the agent/baseline evaluation pipeline, not LLM performance.",
+      "MVP de agente Python con edición restringida de archivos, verificación con pytest y registros SHA-256. 28 tests aprobados en CI con Python 3.11–3.13. Un oráculo offline determinístico valida el pipeline de evaluación agente/baseline, no el rendimiento de un LLM.",
     ),
     stack: ["Python 3.11+", "pytest", "Sandbox", "Agent evaluation"],
+    repository: "https://github.com/HiroNk11/incident-triage-agent",
     diagram: [
       text("Incident", "Incidente"),
       text("Propose + test", "Proponer + probar"),

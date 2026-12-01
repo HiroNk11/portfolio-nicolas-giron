@@ -42,7 +42,7 @@ Rebuild afterward so the PDFs in `dist/` are current. If Chrome is not installed
 
 ComercioPedidos covers six stages: secure API contracts; resilient React/Expo clients; transactional inventory; AI drafting with deterministic validation; operational reporting; and Checkout Pro/payment evidence. The **177 backend tests** and **25 client-core tests** describe that application, not this portfolio's test suite. They are documented evidence from the source repository, not an assertion that those suites were re-run here.
 
-Public demos are interactive showcases with sample data. Payment demonstrations are simulated and receipts are non-fiscal. The source repository contains the full implementation. RBAC/ITGC is an in-memory access-request API; actual account provisioning is not implemented. `incident-triage-agent` was inspected as a local MVP and is shown without a fabricated public source URL. RentaEquipos is labeled .NET 10 / EF Core 10 to match its current project files.
+Public demos are interactive showcases with sample data. Payment demonstrations are simulated and receipts are non-fiscal. The source repository contains the full implementation. RBAC/ITGC is an in-memory access-request API; actual account provisioning is not implemented. [`incident-triage-agent`](https://github.com/HiroNk11/incident-triage-agent) is publicly available, with 28 tests passing in CI across Python 3.11–3.13. Its deterministic offline evaluation verifies the agent/baseline pipeline; it does not measure LLM repair performance. RentaEquipos is labeled .NET 10 / EF Core 10 to match its current project files.
 
 ## Quality checks
 

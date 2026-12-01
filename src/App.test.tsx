@@ -56,7 +56,20 @@ it("filters projects and preserves the featured case", async () => {
   ).toBeInTheDocument();
   await user.click(screen.getByRole("button", { name: "AI & automation" }));
   expect(
-    within(screen.getByTestId("project-card")).queryByRole("link"),
+    within(screen.getByTestId("project-card")).getByRole("link", {
+      name: "View source",
+    }),
+  ).toHaveAttribute(
+    "href",
+    "https://github.com/HiroNk11/incident-triage-agent",
+  );
+  expect(
+    within(screen.getByTestId("project-card")).getByText(
+      /28 tests pass in CI on Python 3.11–3.13/,
+    ),
+  ).toBeInTheDocument();
+  expect(
+    screen.queryByText("Local MVP · source not yet published"),
   ).not.toBeInTheDocument();
   await user.click(screen.getByRole("button", { name: "All projects" }));
   expect(screen.getAllByTestId("project-card")).toHaveLength(5);
