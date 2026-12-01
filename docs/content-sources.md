@@ -24,3 +24,7 @@ Screenshot UI text remains in Spanish because these are real captures from the a
 ## ComercioPedidos visual refresh
 
 On 2026-12-01, replaced the four existing gallery PNGs in `public/projects/` with the exact 1440x1080 (scale 1) screenshots from ComercioPedidos `main` at `21a7087`, after [PR #25](https://github.com/HiroNk11/Proyecto-BackEnd-BaseDeDatos-FrontEnd/pull/25) merged with all five checks passing. Filenames and bilingual captions remain compatible with the gallery data in `src/data/profile.ts`. The captures show the new light-first SaaS design, sticky checkout summary, AI draft stock warnings, operational reports/exports and simulated payments/PDF actions. Each image is below 130 KB; no lossy recompression was necessary. These are real local API/SQL Server captures with fictional data, not a claim that the separate hosted Commerce showcase was redeployed.
+
+## Rental and food-ordering demo refresh
+
+On 2026-12-01, replaced `public/projects/rentaequipos.png` and `burgerpedidos.png` with exact 1440×1080 screenshots from RentaEquipos `42671a1` (operations summary) and BurgerPedidos `fc2d655` (business dashboard). The existing filenames and bilingual project data remain compatible. Both existing public Sites URLs were updated from those tested source trees (Renta v2, Burger v3). These static browser demos use fictional data; SQL concurrency, server authentication and real payment integrations are verified separately in backend code/tests, not executed in the showcase.
