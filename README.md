@@ -72,9 +72,17 @@ The script also regenerates the two one-page A4 resumes. Set `PORTFOLIO_URL` to 
 
 Import this project, choose Vite, use `npm run build` and output directory `dist`. No environment variables are necessary for a root deployment.
 
-### GitHub Pages
+### GitHub Pages — automatic deployment
 
-For a project page at `/portfolio-nicolas-giron/`, set the base path during build:
+Live site: [hironk11.github.io/portfolio-nicolas-giron](https://hironk11.github.io/portfolio-nicolas-giron/).
+
+`.github/workflows/deploy.yml` builds and deploys the site on every push to `main`; it also supports a manual `workflow_dispatch` run. GitHub Pages uses **GitHub Actions** as its build source.
+
+The workflow installs the lockfile with `npm ci`, builds on Node 20 (20.19+), sets `VITE_BASE_PATH=/portfolio-nicolas-giron/`, uploads `dist/` as the Pages artifact and deploys it with the official Pages actions. The deployment job has `pages: write` and `id-token: write`; source checkout uses read-only repository access. Deployments are serialized.
+
+Vite imports Vitest configuration types without loading its runtime during builds. The local test/browser dependencies require newer Node versions, so continue using Node 24.18+ for the full local quality suite. Node 20 deployments install these dev dependencies with npm engine warnings, but do not execute the incompatible test tools. They run the TypeScript check and production build.
+
+For a local build of the same project path:
 
 ```powershell
 $env:VITE_BASE_PATH='/portfolio-nicolas-giron/'
@@ -84,7 +92,9 @@ Remove-Item Env:VITE_BASE_PATH
 
 On POSIX shells: `VITE_BASE_PATH=/portfolio-nicolas-giron/ npm run build`.
 
-Publish the generated `dist/` directory through your Pages workflow. All local images, fonts, PDF links and Vite chunks use the configured base. No client-side router or server rewrite is required. Source repository: [HiroNk11/portfolio-nicolas-giron](https://github.com/HiroNk11/portfolio-nicolas-giron). Publishing source code does not automatically deploy a hosted website.
+All local images, fonts, PDF links and Vite chunks use the configured base. No client-side router or server rewrite is required. The default base remains `/` for local development and root deployments such as Vercel.
+
+Source repository: [HiroNk11/portfolio-nicolas-giron](https://github.com/HiroNk11/portfolio-nicolas-giron). Check the repository’s Actions tab for deployment status; no deployment secret is required.
 
 ## Visual evidence
 
