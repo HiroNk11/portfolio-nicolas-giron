@@ -18,8 +18,8 @@ export const profile = {
     "Desarrollo aplicaciones full-stack y flujos asistidos por IA con foco en datos confiables, decisiones trazables y sistemas mantenibles.",
   ),
   background: text(
-    "Systems Engineer (UAI). Former external IT auditor at EY. Connecting software engineering with a controls-first perspective.",
-    "Ingeniero en Sistemas (UAI). Ex auditor externo de IT en EY. Integro ingeniería de software con una mirada de controles y calidad.",
+    "Systems Engineer (UAI). IT Auditor at EY (2023–2026). Connecting software engineering with a controls-first perspective.",
+    "Ingeniero en Sistemas (UAI). Experiencia como Auditor IT en EY (2023–2026). Integro ingeniería de software con una mirada de controles y calidad.",
   ),
 };
 export const copy = {
