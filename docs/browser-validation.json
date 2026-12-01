@@ -1,0 +1,42 @@
+{
+  "base": "http://127.0.0.1:4180",
+  "viewports": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1080
+      },
+      "language": "en",
+      "violations": [],
+      "passes": 26
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1080
+      },
+      "language": "es",
+      "violations": [],
+      "passes": 26
+    },
+    {
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "language": "en",
+      "violations": [],
+      "passes": 26
+    },
+    {
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "language": "es",
+      "violations": [],
+      "passes": 26
+    }
+  ],
+  "failures": []
+}
