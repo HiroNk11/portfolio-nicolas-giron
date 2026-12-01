@@ -1,5 +1,7 @@
 # Nicolás Girón — Engineering Portfolio
 
+[English](README.md) · [Español](README.es.md)
+
 A data-driven, bilingual portfolio for a Systems Engineer and Software / AI Product Engineer based in Buenos Aires, Argentina. Built independently from the application repositories with React, TypeScript, Vite and Tailwind CSS.
 
 ## Run locally
