@@ -89,6 +89,28 @@ try {
       await page
         .getByRole("button", { name: language.toUpperCase(), exact: true })
         .click();
+      const galleryButtons = page.locator(".gallery-tabs button");
+      for (let index = 0; index < (await galleryButtons.count()); index++) {
+        await galleryButtons.nth(index).click();
+        const preview = page.locator(".gallery figure img");
+        await preview.evaluate((image) => image.decode());
+        if (
+          (await galleryButtons.nth(index).getAttribute("aria-pressed")) !==
+          "true"
+        )
+          failures.push(`Gallery selection failed ${language}/${index}`);
+        if (!(await preview.getAttribute("alt"))?.trim())
+          failures.push(`Missing gallery caption ${language}/${index}`);
+        const dimensions = await preview.evaluate((image) => [
+          image.naturalWidth,
+          image.naturalHeight,
+        ]);
+        if (dimensions[0] !== 1440 || dimensions[1] !== 1080)
+          failures.push(
+            `Invalid gallery dimensions ${language}/${index}: ${dimensions}`,
+          );
+      }
+      await galleryButtons.first().click();
       const qualifications =
         language === "en"
           ? ["Data Networks Technician", "PC Repair Technician"]

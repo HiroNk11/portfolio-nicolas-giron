@@ -20,3 +20,7 @@ Reviewed on 2026-12-01.
 HTTP HEAD returned 200 for the GitHub profile, ComercioPedidos repository and all four public demos during this run. LinkedIn uses the exact user-provided profile URL; login/anti-bot behavior is outside local link validation.
 
 Screenshot UI text remains in Spanish because these are real captures from the applications, rather than translated mockups. Public showcases may expose a subset of the full repository capabilities. Payments are simulated; PDF receipts are non-fiscal.
+
+## ComercioPedidos visual refresh
+
+On 2026-12-01, replaced the four existing gallery PNGs in `public/projects/` with the exact 1440x1080 (scale 1) screenshots from ComercioPedidos `main` at `21a7087`, after [PR #25](https://github.com/HiroNk11/Proyecto-BackEnd-BaseDeDatos-FrontEnd/pull/25) merged with all five checks passing. Filenames and bilingual captions remain compatible with the gallery data in `src/data/profile.ts`. The captures show the new light-first SaaS design, sticky checkout summary, AI draft stock warnings, operational reports/exports and simulated payments/PDF actions. Each image is below 130 KB; no lossy recompression was necessary. These are real local API/SQL Server captures with fictional data, not a claim that the separate hosted Commerce showcase was redeployed.
