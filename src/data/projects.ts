@@ -84,3 +84,33 @@ export const projects: Project[] = [
     image: "turnos.png",
   },
 ];
+
+const commerceBackendTests = 189;
+const commerceFrontendTests = 25;
+export const commerce = {
+  title: "ComercioPedidos",
+  description: text(
+    `Full-stack order and inventory management with ${commerceBackendTests} backend tests and ${commerceFrontendTests} client-core tests. Reproducible Docker Compose with a SQL runtime account restricted to reader/writer roles, /health/live and /health/ready, X-Correlation-ID and rate limiting with 429 ProblemDetails.`,
+    `Gestión full-stack de pedidos e inventario con ${commerceBackendTests} tests backend y ${commerceFrontendTests} tests de núcleo frontend. Docker Compose reproducible con usuario SQL de ejecución limitado a lectura/escritura, /health/live y /health/ready, X-Correlation-ID y rate limiting con 429 ProblemDetails.`,
+  ),
+  layers: [
+    "React / Expo",
+    "API",
+    "Application",
+    "Infrastructure",
+    "SQL Server",
+  ],
+  repository:
+    "https://github.com/HiroNk11/Proyecto-BackEnd-BaseDeDatos-FrontEnd",
+  demo: "https://nicolas-giron-comerciopedidos-demo.nicogiron09.chatgpt.site/",
+  stack: [
+    ".NET",
+    "SQL Server",
+    "React / TypeScript",
+    "Expo",
+    "OpenAI / fallback",
+    "Docker Compose",
+  ],
+  backendTests: commerceBackendTests,
+  frontendTests: commerceFrontendTests,
+};

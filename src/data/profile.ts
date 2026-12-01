@@ -297,29 +297,6 @@ export const toolkit = [
     ],
   },
 ];
-export const commerce = {
-  title: "ComercioPedidos",
-  layers: [
-    "React / Expo",
-    "API",
-    "Application",
-    "Infrastructure",
-    "SQL Server",
-  ],
-  repository:
-    "https://github.com/HiroNk11/Proyecto-BackEnd-BaseDeDatos-FrontEnd",
-  demo: "https://nicolas-giron-comerciopedidos-demo.nicogiron09.chatgpt.site/",
-  stack: [
-    ".NET",
-    "SQL Server",
-    "React / TypeScript",
-    "Expo",
-    "OpenAI / fallback",
-  ],
-  backendTests: 177,
-  frontendTests: 25,
-};
-
 export const resumeHighlights = [
   text(
     "Secure, transactional orders: JWT/OIDC, RBAC, optimistic concurrency, stock audit trails and RFC 7807 errors.",

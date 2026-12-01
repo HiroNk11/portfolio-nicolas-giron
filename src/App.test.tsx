@@ -18,7 +18,7 @@ it("renders all sections and verified engineering evidence", () => {
     "Build with intention.",
   ])
     expect(screen.getByRole("heading", { name })).toBeInTheDocument();
-  expect(screen.getByText("177")).toBeInTheDocument();
+  expect(screen.getByText("189")).toBeInTheDocument();
   expect(screen.getAllByTestId("project-card")).toHaveLength(5);
 });
 it("switches to Spanish, translates navigation and persists preference", async () => {

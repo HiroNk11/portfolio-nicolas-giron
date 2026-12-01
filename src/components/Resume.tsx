@@ -1,5 +1,4 @@
 import {
-  commerce,
   copy,
   education,
   experience,
@@ -9,7 +8,7 @@ import {
   type Language,
   type Localized,
 } from "../data/profile";
-import { projects } from "../data/projects";
+import { commerce, projects } from "../data/projects";
 export default function Resume({ lang }: { lang: Language }) {
   const t = (value: Localized) => value[lang];
   return (
@@ -33,7 +32,7 @@ export default function Resume({ lang }: { lang: Language }) {
       </p>
       <h2>{t(copy.projectsHeading)}</h2>
       <h3>{commerce.title}</h3>
-      <p>{t(copy.caseIntro)}</p>
+      <p>{t(commerce.description)}</p>
       <p>
         {commerce.backendTests} {t(copy.backendTests)} ·{" "}
         {commerce.frontendTests} {t(copy.frontendTests)}

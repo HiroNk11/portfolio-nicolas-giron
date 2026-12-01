@@ -4,7 +4,6 @@ import ProjectCard from "./components/ProjectCard";
 import { asset } from "./lib/assets";
 import { useEffect, useState } from "react";
 import {
-  commerce,
   copy,
   education,
   experience,
@@ -15,7 +14,7 @@ import {
   type Language,
   type Localized,
 } from "./data/profile";
-import { projects, type Category } from "./data/projects";
+import { commerce, projects, type Category } from "./data/projects";
 
 function initialLanguage(): Language {
   try {
@@ -156,15 +155,15 @@ export default function App() {
             </div>
             <div className="evidence-strip">
               <div>
-                <strong>177</strong>
+                <strong>{commerce.backendTests}</strong>
                 <span>{t(copy.backendTests)}</span>
               </div>
               <div>
-                <strong>25</strong>
+                <strong>{commerce.frontendTests}</strong>
                 <span>{t(copy.frontendTests)}</span>
               </div>
               <div>
-                <strong>6</strong>
+                <strong>{stages.length}</strong>
                 <span>{t(copy.stagesLabel)}</span>
               </div>
             </div>
@@ -180,7 +179,7 @@ export default function App() {
               <span className="project-name mono">{commerce.title}</span>
             </div>
             <div className="case-intro">
-              <p className="lead">{t(copy.caseIntro)}</p>
+              <p className="lead">{t(commerce.description)}</p>
               <div>
                 <div className="actions">
                   <External
