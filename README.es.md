@@ -94,3 +94,7 @@ En POSIX: `VITE_BASE_PATH=/portfolio-nicolas-giron/ npm run build`. Imágenes, f
 - [Publicación del perfil](PROFILE_PUBLICATION_REPORT.md), [ejecución inicial](NIGHT_RUN_REPORT.md) y [fuentes del contenido](docs/content-sources.md).
 
 Los reportes de respaldo conservan su idioma original. Las capturas de las aplicaciones mantienen los textos de sus interfaces reales, con captions EN/ES en el portfolio.
+
+## FinOps / Costos
+
+[Default-safe external services, offline operation and hosting limits / Proveedores externos, ejecución offline y límites de hosting](FINOPS.md).
