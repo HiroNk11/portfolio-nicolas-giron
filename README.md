@@ -107,3 +107,7 @@ Source repository: [HiroNk11/portfolio-nicolas-giron](https://github.com/HiroNk1
 - [Full mobile page](docs/screenshots/portfolio-375-full.png)
 
 See [PROFILE_PUBLICATION_REPORT.md](PROFILE_PUBLICATION_REPORT.md) for the profile update and source publication. See [NIGHT_RUN_REPORT.md](NIGHT_RUN_REPORT.md) for checkpoint results, source decisions and recommended follow-up.
+
+## FinOps / Costos
+
+[Default-safe external services, offline operation and hosting limits / Proveedores externos, ejecución offline y límites de hosting](FINOPS.md).
