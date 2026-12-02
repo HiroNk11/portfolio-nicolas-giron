@@ -18,7 +18,7 @@ it("renders all sections and verified engineering evidence", () => {
     "Build with intention.",
   ])
     expect(screen.getByRole("heading", { name })).toBeInTheDocument();
-  expect(screen.getByText("189")).toBeInTheDocument();
+  expect(screen.getByText("209")).toBeInTheDocument();
   expect(screen.getAllByTestId("project-card")).toHaveLength(5);
 });
 it("switches to Spanish, translates navigation and persists preference", async () => {
@@ -65,7 +65,7 @@ it("filters projects and preserves the featured case", async () => {
   );
   expect(
     within(screen.getByTestId("project-card")).getByText(
-      /28 tests pass in CI on Python 3.11–3.13/,
+      /35 CI tests on Python 3.11–3.13/,
     ),
   ).toBeInTheDocument();
   expect(
