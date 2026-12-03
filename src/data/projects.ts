@@ -17,8 +17,8 @@ export const projects: Project[] = [
     title: "RentaEquipos",
     category: "fullstack",
     description: text(
-      "Equipment rentals with transactional availability checks, reservation states and pickup/returns. The interactive browser demo uses fictional data.",
-      "Alquiler de equipos con disponibilidad transaccional, estados de reserva y retiros/devoluciones. La demo interactiva del navegador utiliza datos ficticios.",
+      "Equipment rentals with transactional availability checks and reservation/pickup/return states. 16 unit tests + 29 Playwright tests. Interactive static demo with fictional browser data; FinOps: $0 provider usage by default.",
+      "Alquiler de equipos con disponibilidad transaccional, estados de reserva y retiros/devoluciones. 16 tests unitarios + 29 pruebas Playwright. Demo estática interactiva con datos ficticios en el navegador; FinOps: consumo de proveedores $0 por defecto.",
     ),
     stack: [".NET 10", "EF Core 10", "SQL Server", "Swagger"],
     repository: "https://github.com/HiroNk11/RentaEquipos",
@@ -62,8 +62,8 @@ export const projects: Project[] = [
     title: "BurgerPedidos",
     category: "fullstack",
     description: text(
-      "Food ordering with an Expo storefront, React panel and .NET API. Try non-stacking promotions, delivery tracking and simulated checkout in the public demo.",
-      "Pedidos de comida con tienda Expo, panel React y API .NET. La demo permite probar promociones sin acumulación, seguimiento y checkout simulado.",
+      "Food ordering with favorites, session sales ranking, non-stacking promotions, tracking and simulated checkout. 138 backend checks, 31 mobile tests, 18 demo tests and 3 Playwright journeys. Interactive static demo; FinOps: $0 provider usage by default.",
+      "Pedidos con favoritos, ranking de la sesión, promociones sin acumulación, seguimiento y checkout simulado. 138 comprobaciones backend, 31 tests mobile, 18 de demo y 3 recorridos Playwright. Demo estática interactiva; FinOps: consumo de proveedores $0 por defecto.",
     ),
     stack: [".NET 10", "React", "React Native / Expo", "SQL Server"],
     repository: "https://github.com/HiroNk11/BurgerPedidos",

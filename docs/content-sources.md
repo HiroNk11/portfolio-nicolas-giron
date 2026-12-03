@@ -42,3 +42,15 @@ On 2026-12-02, synchronized the four existing ComercioPedidos gallery files from
 The portfolio keeps its existing payment asset filename `07-payments-and-receipts.png`, sourced from the new `10-approved-payment-and-receipt.png` capture to show the enabled PDF action after simulated approval.
 
 Immutable capture source: [ComercioPedidos PR #33](https://github.com/HiroNk11/Proyecto-BackEnd-BaseDeDatos-FrontEnd/pull/33), commit `90253e4`. Backend and client metrics remain 209 / 25; the portfolio retains its 13 component tests and EN/ES content.
+
+
+## Rental and food-ordering final release — 2026-12-03
+
+After green-check merges of [BurgerPedidos #5](https://github.com/HiroNk11/BurgerPedidos/pull/5) and [RentaEquipos #30](https://github.com/HiroNk11/RentaEquipos/pull/30), synchronized the exact 1440×1080 (scale 1) assets from their updated main branches:
+
+- `public/projects/burgerpedidos.png` ← BurgerPedidos `a08036d`, `docs/screenshots/dashboard.png`.
+- `public/projects/rentaequipos.png` ← RentaEquipos `1d0224d`, `docs/screenshots/resumen.png`.
+
+BurgerPedidos: 138 backend checks with real local SQL Server, 31 mobile state tests, 18 demo domain tests and 3 Playwright journeys. [CI](https://github.com/HiroNk11/BurgerPedidos/actions/runs/47017285875) passed. RentaEquipos: 16 frontend demo unit tests and 29 Playwright tests; [CI](https://github.com/HiroNk11/RentaEquipos/actions/runs/47016412425) passed. Counts are distinct suites, not this portfolio's 13 component tests.
+
+Both existing public demos were separately published and browser-tested during the prior release: Burger version 5 and Renta version 3. Their fictional browser data operates without a backend or paid-provider calls. FinOps means $0 external-provider usage by default; it does not certify an account-wide hosting invoice. Source policies: [BurgerPedidos FINOPS](https://github.com/HiroNk11/BurgerPedidos/blob/main/FINOPS.md) and [RentaEquipos FINOPS](https://github.com/HiroNk11/RentaEquipos/blob/main/FINOPS.md). Existing image filenames and public demo links are preserved; EN/ES project descriptions share the same verified metrics.
