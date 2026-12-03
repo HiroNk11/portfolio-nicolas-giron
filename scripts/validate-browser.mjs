@@ -65,6 +65,21 @@ try {
     });
     await page.goto(base, { waitUntil: "networkidle" });
     await page.evaluate(() => document.fonts.ready);
+    const galleryButtons = page.locator(".gallery-tabs button");
+    for (let i = 0; i < (await galleryButtons.count()); i++) {
+      await galleryButtons.nth(i).click();
+      await page.locator(".gallery figure img").evaluate((img) => img.decode());
+      const valid = await page
+        .locator(".gallery figure img")
+        .evaluate(
+          (img) => img.naturalWidth === 1440 && img.naturalHeight === 1080,
+        );
+      if (!valid)
+        failures.push(`Invalid gallery image ${viewport.width}: ${i}`);
+    }
+    await galleryButtons.first().click();
+    await page.locator(".gallery figure img").evaluate((img) => img.decode());
+    await page.evaluate(() => window.scrollTo(0, 0));
     const overflow = await page.evaluate(
       () => document.documentElement.scrollWidth > window.innerWidth,
     );
